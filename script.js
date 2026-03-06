@@ -41,3 +41,8 @@ function useDecodeURI() {
     let result = decodeURI(value);
     displayResult(result);
 }
+
+function getRandomNumber() {
+    let result = Math.floor(Math.random() * 101);
+    displayResult(result);
+}
